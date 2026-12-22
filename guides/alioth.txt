@@ -1,0 +1,10 @@
+Device: POCO F3 / Mi 11x / Redmi K40 (alioth,aliothin)
+
+### Installation Steps
+
+1. Flash recovery.
+2. Flash OS1.0.2.0.TKHMIXM firmware.
+3. Flash ROM (make sure OFX Auto Refresh is ticked).
+4. Reboot to recovery.
+5. Format data.
+6. Reboot to system.
